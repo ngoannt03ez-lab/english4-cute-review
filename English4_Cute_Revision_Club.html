@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff4f7">
+<title>English 4 – Cute Revision Club</title>
+<style>
+:root{--pink:#ff8fb1;--rose:#ffe1eb;--purple:#a78bfa;--lav:#eee9ff;--blue:#9bd8f5;--mint:#b8ead7;--yellow:#ffe69a;--ink:#4b4260;--paper:#fffdfd}
+*{box-sizing:border-box} body{margin:0;background:linear-gradient(135deg,#fff4f7,#f3f0ff 55%,#effaff);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink)}
+header{padding:25px 18px 18px;text-align:center;background:radial-gradient(circle at 15% 20%,#fff 0 5%,transparent 6%),linear-gradient(120deg,#ffdce8,#e9e2ff);border-radius:0 0 32px 32px}
+.badge{display:inline-block;background:#fff;padding:7px 13px;border-radius:30px;font-size:12px;font-weight:800;color:#ad6382;letter-spacing:.5px}
+h1{font-size:clamp(26px,6vw,40px);margin:12px 0 5px;line-height:1.1;color:#765a9e} header p{margin:8px auto;max-width:600px;font-size:15px}
+.hero{font-size:52px;margin:8px 0}
+.wrap{max-width:900px;margin:auto;padding:16px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}.nav button{white-space:nowrap;border:0;background:white;color:#78668e;border-radius:20px;padding:11px 15px;font-weight:800;box-shadow:0 3px 0 #e7dff1}.nav button.active{background:#a78bfa;color:white}
+.card{background:var(--paper);border:2px solid #f1e7f7;border-radius:24px;padding:18px;margin:12px 0;box-shadow:0 7px 18px #bba9d522}
+h2{margin:0 0 12px;color:#8565b1;font-size:22px} h3{color:#b56c91;margin:14px 0 8px}
+.unitgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.unit{border:0;border-radius:20px;padding:14px 8px;background:#fff0f5;color:var(--ink);font-weight:800;min-height:120px}.unit:nth-child(2){background:#f0ebff}.unit:nth-child(3){background:#eaf8ff}.unit span{display:block;font-size:36px;margin-bottom:6px}
+.pill{display:inline-block;background:#f5efff;border-radius:15px;padding:5px 10px;margin:3px;font-size:13px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px;border-bottom:1px solid #f0e8f4;text-align:left}th{color:#9a6aaf;background:#fbf7ff}
+.pattern{background:#fff7e2;border-left:5px solid #ffd36e;border-radius:12px;padding:12px;margin:9px 0}
+.big{font-size:25px;text-align:center;margin:8px}
+button{font:inherit;cursor:pointer}.action{border:0;border-radius:16px;background:#ff91b4;color:white;padding:11px 17px;font-weight:800;box-shadow:0 4px 0 #e8759a}.secondary{background:#a78bfa;box-shadow:0 4px 0 #8c70dc}.choice{display:block;width:100%;text-align:left;border:2px solid #eee5f5;background:white;padding:12px;border-radius:15px;margin:8px 0;color:var(--ink);font-weight:700}.choice:active{transform:scale(.99)}.correct{border-color:#6fcda8;background:#effcf6}.wrong{border-color:#ff9caf;background:#fff1f4}
+.feedback{min-height:25px;font-weight:800;margin:10px 0}.score{background:#fff6d9;border-radius:18px;padding:12px;text-align:center;font-weight:800}
+.flash{background:linear-gradient(135deg,#fff1f6,#f2edff);border-radius:20px;text-align:center;padding:20px}.flash .word{font-size:30px;font-weight:900;color:#8565b1}.flash .emoji{font-size:55px}.small{font-size:13px;color:#8a8197}
+input[type=text]{width:100%;padding:13px;border:2px solid #eadff2;border-radius:14px;font:inherit;margin:8px 0}
+footer{text-align:center;padding:20px;color:#93869f;font-size:12px}
+@media(max-width:560px){.unitgrid{grid-template-columns:1fr}.unit{min-height:75px;text-align:left;padding:10px 15px}.unit span{display:inline-block;vertical-align:middle;margin:0 12px 0 0}.card{padding:15px}td,th{padding:8px 6px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="badge">🌷 GLOBAL SUCCESS • GRADE 4</div>
+ <div class="hero">🐰📚🌈</div>
+ <h1>ENGLISH 4<br>CUTE REVISION CLUB</h1>
+ <p>Cùng học từ vựng, luyện mẫu câu và chinh phục Unit 8–10 nhé!</p>
+ <div>⭐ ⭐ ⭐ · Learn a little, shine a lot! · ⭐ ⭐ ⭐</div>
+</header>
+<main class="wrap">
+ <div class="nav">
+  <button class="active" onclick="show('home',this)">🏠 Trang chủ</button>
+  <button onclick="show('u8',this)">🎨 Unit 8</button>
+  <button onclick="show('u9',this)">🏅 Unit 9</button>
+  <button onclick="show('u10',this)">🏖️ Unit 10</button>
+  <button onclick="show('quiz',this)">🧠 Quiz</button>
+ </div>
+ <section id="home" class="page">
+  <div class="card">
+   <h2>Xin chào, little superstar! 🐣</h2>
+   <p>Chọn một bài học để bắt đầu. Học xong nhớ làm Quiz để kiểm tra xem mình đã nhớ được bao nhiêu nhé!</p>
+   <div class="unitgrid">
+    <button class="unit" onclick="go('u8')"><span>🎨</span>UNIT 8<br><small>My favourite subjects</small></button>
+    <button class="unit" onclick="go('u9')"><span>🏅</span>UNIT 9<br><small>Our sports day</small></button>
+    <button class="unit" onclick="go('u10')"><span>🏖️</span>UNIT 10<br><small>Our summer holidays</small></button>
+   </div>
+  </div>
+  <div class="card"><h2>🎯 Nhiệm vụ hôm nay</h2><p>🌸 Nhớ từ mới → 💬 Nói câu hoàn chỉnh → 🎧 Nghe và nhắc lại → 🏆 Làm bài kiểm tra.</p><div class="score">⭐ Sao của bạn: <span id="stars">0</span></div></div>
+  <div class="card"><h2>💡 Mẹo học siêu nhanh</h2><p>Đọc từ tiếng Anh thành tiếng 2 lần, che nghĩa tiếng Việt rồi tự nhớ lại. Đừng sợ sai — sai là một bước để giỏi hơn!</p></div>
+ </section>
+ <section id="u8" class="page" hidden>
+  <div class="card"><div class="big">🎨 🖥️ 📚 🎵 ⚽</div><h2>UNIT 8 – MY FAVOURITE SUBJECTS</h2>
+   <h3>📖 Vocabulary – Từ vựng</h3>
+   <table><tr><th>English</th><th>Tiếng Việt</th><th>Gợi nhớ</th></tr>
+   <tr><td>English</td><td>môn Tiếng Anh</td><td>🗣️</td></tr><tr><td>Maths</td><td>môn Toán</td><td>➗</td></tr><tr><td>Art</td><td>môn Mỹ thuật</td><td>🖌️</td></tr><tr><td>Music</td><td>môn Âm nhạc</td><td>🎼</td></tr><tr><td>IT</td><td>môn Tin học</td><td>💻</td></tr><tr><td>PE</td><td>môn Giáo dục thể chất</td><td>⚽</td></tr><tr><td>painter</td><td>hoạ sĩ</td><td>👩‍🎨</td></tr><tr><td>teacher</td><td>giáo viên</td><td>👩‍🏫</td></tr></table>
+   <h3>💬 Sentence patterns – Mẫu câu</h3>
+   <div class="pattern"><b>What's your favourite subject?</b><br>Môn học yêu thích của bạn là gì?<br><b>It's English.</b> – Đó là môn Tiếng Anh.</div>
+   <div class="pattern"><b>Why do you like Art?</b><br>Tại sao bạn thích Mỹ thuật?<br><b>Because I want to be a painter.</b> – Vì mình muốn trở thành hoạ sĩ.</div>
+   <button class="action" onclick="speak('What is your favourite subject? It is English. Why do you like Art? Because I want to be a painter.')">🔊 Nghe mẫu câu</button>
+  </div>
+ </section>
+ <section id="u9" class="page" hidden>
+  <div class="card"><div class="big">🏃‍♀️ 🏃‍♂️ 🏆 🎽</div><h2>UNIT 9 – OUR SPORTS DAY</h2>
+   <h3>📖 Vocabulary – Từ vựng</h3>
+   <table><tr><th>English</th><th>Tiếng Việt</th><th>Gợi nhớ</th></tr>
+   <tr><td>sports day</td><td>ngày hội thể thao</td><td>🏅</td></tr><tr><td>January</td><td>tháng Một</td><td>❄️</td></tr><tr><td>February</td><td>tháng Hai</td><td>💗</td></tr><tr><td>March</td><td>tháng Ba</td><td>🌱</td></tr><tr><td>April</td><td>tháng Tư</td><td>🌷</td></tr><tr><td>May</td><td>tháng Năm</td><td>☀️</td></tr><tr><td>June</td><td>tháng Sáu</td><td>🍉</td></tr><tr><td>July</td><td>tháng Bảy</td><td>🏖️</td></tr><tr><td>August</td><td>tháng Tám</td><td>🌻</td></tr><tr><td>September</td><td>tháng Chín</td><td>🎒</td></tr><tr><td>October</td><td>tháng Mười</td><td>🎃</td></tr><tr><td>November</td><td>tháng Mười Một</td><td>🍂</td></tr><tr><td>December</td><td>tháng Mười Hai</td><td>🎄</td></tr></table>
+   <h3>💬 Sentence patterns</h3>
+   <div class="pattern"><b>When's your sports day?</b><br>Ngày hội thể thao của bạn khi nào?<br><b>It's in September.</b> – Vào tháng Chín.</div>
+   <div class="pattern"><b>Is your sports day in May?</b><br>Ngày hội thể thao của bạn vào tháng Năm phải không?<br><b>Yes, it is. / No, it isn't.</b></div>
+   <button class="action" onclick="speak('When is your sports day? It is in September. Is your sports day in May? Yes, it is. No, it is not.')">🔊 Nghe mẫu câu</button>
+  </div>
+ </section>
+ <section id="u10" class="page" hidden>
+  <div class="card"><div class="big">🏝️ 🏕️ 🚗 🌞</div><h2>UNIT 10 – OUR SUMMER HOLIDAYS</h2>
+   <h3>📖 Vocabulary – Từ vựng</h3>
+   <table><tr><th>English</th><th>Tiếng Việt</th><th>Gợi nhớ</th></tr>
+   <tr><td>beach</td><td>bãi biển</td><td>🏖️</td></tr><tr><td>campsite</td><td>khu cắm trại</td><td>⛺</td></tr><tr><td>countryside</td><td>vùng nông thôn</td><td>🌾</td></tr><tr><td>city</td><td>thành phố</td><td>🏙️</td></tr><tr><td>last summer</td><td>mùa hè năm ngoái</td><td>🌞</td></tr><tr><td>last weekend</td><td>cuối tuần trước</td><td>📅</td></tr></table>
+   <h3>💬 Sentence patterns</h3>
+   <div class="pattern"><b>Where were you last summer?</b><br>Mùa hè năm ngoái bạn đã ở đâu?<br><b>I was in Da Nang.</b> – Mình đã ở Đà Nẵng.</div>
+   <div class="pattern"><b>Were you at the beach last weekend?</b><br>Cuối tuần trước bạn có ở bãi biển không?<br><b>Yes, I was. / No, I wasn't.</b></div>
+   <div class="pattern"><b>Remember!</b> I was = tôi đã ở; Were you...? = Bạn đã ở...?; wasn't = was not.</div>
+   <button class="action" onclick="speak('Where were you last summer? I was in Da Nang. Were you at the beach last weekend? Yes, I was. No, I was not.')">🔊 Nghe mẫu câu</button>
+  </div>
+ </section>
+ <section id="quiz" class="page" hidden>
+  <div class="card"><h2>🧠 Super Quiz – Thử thách 10 câu</h2><p>Chọn đáp án đúng. Mỗi câu đúng được 1 sao nhé!</p><div class="score">⭐ Điểm: <span id="points">0</span>/10</div><div id="question" style="font-size:18px;font-weight:900;margin:18px 0 10px"></div><div id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="action secondary" id="next" onclick="nextQ()" hidden>Câu tiếp theo ➜</button></div>
+  <div class="card"><h2>✍️ Mini writing</h2><p>Hoàn thành câu: <b>My favourite subject is ______.</b></p><input id="write" type="text" placeholder="Write your answer here..."><button class="action" onclick="checkWrite()">Kiểm tra câu trả lời</button><div id="writeResult" class="feedback"></div></div>
+ </section>
+</main>
+<footer>Made with 💗 for curious little learners · English 4 Revision Club</footer>
+<script>
+let stars=0, qi=0, points=0, answered=false;
+const qs=[
+["What is “môn Tin học” in English?",["PE","IT","Art","Music"],1,"IT = môn Tin học. 💻"],
+["Choose the correct answer: What's your favourite subject?",["It's Maths.","Because I like it.","In May.","I was at home."],0,"Câu hỏi hỏi môn học yêu thích → trả lời “It's Maths.”"],
+["Why do you like Art?",["It's in June.","Because I want to be a painter.","I was at the beach.","Yes, I am."],1,"Because dùng để nêu lý do."],
+["“Ngày hội thể thao” là…",["summer holiday","sports day","campsite","countryside"],1,"Sports day = ngày hội thể thao. 🏅"],
+["When's your sports day? – It's ___ September.",["on","at","in","to"],2,"Dùng in trước tháng: in September."],
+["Tháng Mười Hai là…",["October","November","December","January"],2,"December = tháng Mười Hai. 🎄"],
+["What is “bãi biển” in English?",["beach","city","school","campsite"],0,"Beach = bãi biển. 🏖️"],
+["Where were you last summer? – I ___ in Da Nang.",["am","is","was","were"],2,"I đi với was khi nói về quá khứ."],
+["Were you at the beach? – Yes, I ___.",["was","were","am","do"],0,"Câu hỏi Were you...? trả lời ngắn: Yes, I was."],
+["Choose the correct sentence.",["I were at the beach.","I was at the beach.","I is at the beach.","I be at the beach."],1,"Với chủ ngữ I, dùng was."]
+];
+function show(id,btn){document.querySelectorAll('.page').forEach(x=>x.hidden=true);document.getElementById(id).hidden=false;document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));if(btn)btn.classList.add('active');if(id==='quiz'&&qi===0)renderQ();window.scrollTo({top:0,behavior:'smooth'});}
+function go(id){let b=[...document.querySelectorAll('.nav button')].find(x=>x.textContent.toLowerCase().includes(id));show(id,b)}
+function renderQ(){answered=false;let q=qs[qi];document.getElementById('question').textContent=`Câu ${qi+1}/10 · ${q[0]}`;let box=document.getElementById('answers');box.innerHTML='';q[1].forEach((a,i)=>{let b=document.createElement('button');b.className='choice';b.textContent=String.fromCharCode(65+i)+'. '+a;b.onclick=()=>answer(i,b);box.appendChild(b)});document.getElementById('feedback').textContent='';document.getElementById('next').hidden=true;}
+function answer(i,b){if(answered)return;answered=true;let q=qs[qi],ok=i===q[2];b.classList.add(ok?'correct':'wrong');if(ok){points++;stars++;document.getElementById('points').textContent=points;document.getElementById('stars').textContent=stars;document.getElementById('feedback').textContent='🌟 Chính xác! +1 sao · '+q[3]}else{document.getElementById('feedback').textContent='💗 Chưa đúng rồi. Đáp án đúng là '+String.fromCharCode(65+q[2])+'. '+q[1][q[2]]+'. '+q[3]}document.getElementById('next').textContent=qi===9?'Xem kết quả 🏆':'Câu tiếp theo ➜';document.getElementById('next').hidden=false;}
+function nextQ(){if(qi<9){qi++;renderQ()}else{document.getElementById('question').textContent=`Hoàn thành rồi! Bạn đạt ${points}/10 điểm. ${points>=8?'Xuất sắc! 🌈':'Cố gắng thêm nhé! 💪'}`;document.getElementById('answers').innerHTML='';document.getElementById('feedback').textContent='Bấm tải lại trang nếu muốn làm lại bài quiz.';document.getElementById('next').hidden=true;}}
+function checkWrite(){let v=document.getElementById('write').value.trim();document.getElementById('writeResult').textContent=v?'Good job! 🌷 Hãy nhớ viết hoa tên môn học nhé.':'Bạn hãy điền tên một môn học bằng tiếng Anh nha!';}
+function speak(t){if(!('speechSynthesis'in window)){alert('Trình duyệt này chưa hỗ trợ đọc văn bản.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.82;speechSynthesis.speak(u)}
+renderQ();
+</script>
+</body></html>
